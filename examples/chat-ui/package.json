@@ -22,7 +22,7 @@
     "@tailwindcss/typography": "^0.5.16",
     "@tailwindcss/vite": "^4.0.14",
     "ai": "^4.1.61",
-    "hono": "^4.7.9",
+    "hono": "^4.11.7",
     "idb": "^8.0.2",
     "lucide-react": "^0.482.0",
     "react": "^19.0.0",
